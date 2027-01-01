@@ -34,25 +34,25 @@ export const Projects = () => {
   });
 
   return (
-    <section id="projects" className="py-28 relative z-10 bg-[#080a0f] border-t border-white/[0.06] scroll-mt-24 sm:scroll-mt-28">
+    <section id="projects" className="py-28 relative z-10 bg-[#f8fafc] border-t border-slate-200/80 scroll-mt-24 sm:scroll-mt-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16 pb-8 border-b border-white/[0.06]">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16 pb-8 border-b border-slate-200/80">
           <div>
-            <div className="font-mono text-xs text-sky-400 tracking-widest uppercase mb-3 flex items-center gap-2">
+            <div className="font-mono text-xs text-sky-600 tracking-widest uppercase mb-3 flex items-center gap-2">
               <span>01 // PRODUCTION CASE STUDIES</span>
               <span className="w-12 h-px bg-sky-500/40" />
             </div>
-            <h2 className="font-display font-extrabold text-4xl sm:text-6xl text-white tracking-tight uppercase">
+            <h2 className="font-display font-extrabold text-4xl sm:text-6xl text-slate-900 tracking-tight uppercase">
               ENGINEERED <br />
-              <span className="text-slate-100">
-                CASE <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-400">STUDIES</span>
+              <span className="text-slate-800">
+                CASE <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-600 to-indigo-600">STUDIES</span>
               </span>
             </h2>
           </div>
 
           {/* Interactive Filter Pills */}
-          <div className="flex flex-wrap items-center gap-2 bg-[#0c0e16] p-1.5 rounded-full border border-white/[0.07]">
+          <div className="flex flex-wrap items-center gap-2 bg-white p-1.5 rounded-full border border-slate-200/80 shadow-sm">
             {categories.map((cat) => (
               <button
                 key={cat}
@@ -76,40 +76,40 @@ export const Projects = () => {
             return (
               <div
                 key={project.id}
-                className="group relative rounded-3xl bg-gradient-to-b from-[#0e111a] to-[#080a0f] border border-white/[0.08] p-4 sm:p-8 lg:p-12 hover:border-sky-500/30 transition-all duration-500 shadow-2xl shadow-black/60 overflow-hidden"
+                className="group relative rounded-3xl bg-white border border-slate-200/80 p-4 sm:p-8 lg:p-12 hover:border-sky-400/60 transition-all duration-500 shadow-sm hover:shadow-md overflow-hidden"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
                   {/* Left Column: Context, Problem & Decisions */}
                   <div className={`lg:col-span-7 ${!isEven ? 'lg:order-2' : ''}`}>
                     <div className="flex flex-wrap items-center gap-3 mb-4">
-                      <span className="font-mono text-xs font-bold text-sky-400 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 uppercase tracking-widest">
+                      <span className="font-mono text-xs font-bold text-sky-700 px-3 py-1 rounded-full bg-sky-50 border border-sky-200 uppercase tracking-widest">
                         CASE 0{index + 1}
                       </span>
-                      <span className="font-mono text-xs text-slate-400 uppercase tracking-wider">
+                      <span className="font-mono text-xs text-slate-500 uppercase tracking-wider">
                         {project.tag}
                       </span>
-                      <span className="text-xs text-emerald-400 font-mono flex items-center gap-1.5 ml-auto">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                      <span className="text-xs text-emerald-700 font-mono flex items-center gap-1.5 ml-auto font-medium">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                         {project.status}
                       </span>
                     </div>
 
-                    <h3 className="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-white mb-3 group-hover:text-sky-300 transition-colors">
+                    <h3 className="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-900 mb-3 group-hover:text-sky-700 transition-colors">
                       {project.title}
                     </h3>
 
                     {/* Problem Statement */}
                     {project.problem && (
-                      <div className="mb-4 p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.05] text-xs sm:text-sm text-slate-300">
-                        <strong className="text-sky-300 font-mono text-xs uppercase block mb-1">Problem Statement:</strong>
+                      <div className="mb-4 p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 text-xs sm:text-sm text-slate-700">
+                        <strong className="text-sky-700 font-mono text-xs uppercase block mb-1">Problem Statement:</strong>
                         {project.problem}
                       </div>
                     )}
 
                     {/* Contributions */}
                     {project.contributions && (
-                      <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6 font-normal">
-                        <strong className="text-white font-semibold">Personal Ownership: </strong>
+                      <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6 font-normal">
+                        <strong className="text-slate-900 font-semibold">Personal Ownership: </strong>
                         {project.contributions}
                       </p>
                     )}

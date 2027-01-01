@@ -42,7 +42,7 @@ export const Navbar = ({ onOpenResume }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? 'py-3 bg-[#050609]/85 backdrop-blur-xl border-b border-white/[0.08] shadow-2xl shadow-black/50'
+          ? 'py-3 bg-white/85 backdrop-blur-xl border-b border-slate-200/80 shadow-sm'
           : 'py-6 bg-transparent'
       }`}
     >
@@ -52,18 +52,18 @@ export const Navbar = ({ onOpenResume }) => {
           <Magnetic strength={0.2}>
             <a
               href="#"
-              className="flex items-center gap-3 group text-white font-semibold text-lg tracking-tight focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 rounded-xl"
+              className="flex items-center gap-3 group text-slate-900 font-semibold text-lg tracking-tight focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 rounded-xl"
             >
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-500 to-indigo-600 p-[1px] shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform duration-300">
-                <div className="w-full h-full bg-[#0a0c13] rounded-[11px] flex items-center justify-center">
-                  <Terminal className="w-4 h-4 text-sky-400 group-hover:text-white transition-colors" />
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-500 to-indigo-600 p-[1px] shadow-md shadow-sky-500/20 group-hover:scale-105 transition-transform duration-300">
+                <div className="w-full h-full bg-white rounded-[11px] flex items-center justify-center">
+                  <Terminal className="w-4 h-4 text-sky-600 group-hover:text-indigo-600 transition-colors" />
                 </div>
               </div>
               <div className="flex flex-col text-left">
-                <span className="font-display font-bold tracking-tight text-white leading-tight">
-                  PRATIK<span className="text-sky-400">.</span>
+                <span className="font-display font-bold tracking-tight text-slate-900 leading-tight">
+                  PRATIK<span className="text-sky-600">.</span>
                 </span>
-                <span className="font-mono text-[10px] text-slate-400 tracking-widest uppercase">
+                <span className="font-mono text-[10px] text-slate-500 tracking-widest uppercase">
                   LEAD ENGINEER
                 </span>
               </div>
@@ -71,21 +71,21 @@ export const Navbar = ({ onOpenResume }) => {
           </Magnetic>
 
           {/* Desktop Floating Pill Navigation */}
-          <nav className="hidden lg:flex items-center gap-1 bg-[#0b0d14]/85 border border-white/[0.08] rounded-full p-1.5 backdrop-blur-2xl shadow-xl shadow-black/40">
+          <nav className="hidden lg:flex items-center gap-1 bg-white/90 border border-slate-200/80 rounded-full p-1.5 backdrop-blur-2xl shadow-sm">
             {navLinks.map((link) => {
               const isActive = activeSection === link.id;
               return (
                 <a
                   key={link.name}
                   href={link.href}
-                  className={`relative px-3.5 py-1.5 text-xs font-mono tracking-wider uppercase transition-all duration-300 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 ${
+                  className={`relative px-3.5 py-1.5 text-xs font-mono tracking-wider uppercase transition-all duration-300 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 ${
                     isActive
-                      ? 'text-white font-semibold'
-                      : 'text-slate-400 hover:text-white hover:bg-white/5'
+                      ? 'text-slate-900 font-semibold'
+                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100/80'
                   }`}
                 >
                   {isActive && (
-                    <span className="absolute inset-0 rounded-full bg-gradient-to-r from-sky-500/20 to-indigo-500/20 border border-sky-400/40 -z-10 animate-fade-in" />
+                    <span className="absolute inset-0 rounded-full bg-sky-50 border border-sky-200 -z-10 animate-fade-in" />
                   )}
                   {link.name}
                 </a>

@@ -36,17 +36,17 @@ export const Hero = ({ onOpenResume }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full flex-grow flex flex-col justify-center">
         {/* Top Meta Bar */}
         <div className="flex flex-wrap items-center justify-between gap-3 sm:gap-4 mb-8">
-          <div className="inline-flex items-center gap-2.5 sm:gap-3 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#111420]/85 border border-white/[0.07] backdrop-blur-xl shadow-lg max-w-full">
+          <div className="inline-flex items-center gap-2.5 sm:gap-3 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-white/90 border border-slate-200/80 backdrop-blur-xl shadow-sm max-w-full">
             <span className="relative flex h-2 w-2 shrink-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
             </span>
-            <span className="font-mono text-[11px] sm:text-xs text-slate-300 font-medium truncate">
-              AVAILABLE FOR HIRE <span className="text-slate-500">•</span> PUNE {time ? `${time} IST` : '17:30 IST'}
+            <span className="font-mono text-[11px] sm:text-xs text-slate-700 font-medium truncate">
+              AVAILABLE FOR HIRE <span className="text-slate-400">•</span> PUNE {time ? `${time} IST` : '17:30 IST'}
             </span>
           </div>
 
-          <div className="font-mono text-[10px] sm:text-xs text-sky-400 tracking-wider uppercase border border-sky-500/20 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-sky-500/10">
+          <div className="font-mono text-[10px] sm:text-xs text-sky-700 tracking-wider uppercase border border-sky-200 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-sky-50">
             SOFTWARE ENGINEER &amp; MOBILE LEAD
           </div>
         </div>
@@ -60,19 +60,19 @@ export const Hero = ({ onOpenResume }) => {
               <span>FULL-STACK ARCHITECTURE &amp; MOBILE SYSTEMS</span>
             </div>
 
-            <h1 className="font-display font-extrabold text-4xl sm:text-6xl md:text-7xl lg:text-6xl xl:text-7xl 2xl:text-8xl tracking-tight text-white leading-[0.95] sm:leading-[0.92] uppercase select-none">
+            <h1 className="font-display font-extrabold text-4xl sm:text-6xl md:text-7xl lg:text-6xl xl:text-7xl 2xl:text-8xl tracking-tight text-slate-900 leading-[0.95] sm:leading-[0.92] uppercase select-none">
               <span className="inline-block whitespace-nowrap">PRATIK</span>
               <br />
-              <span className="inline-block whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-sky-400 to-indigo-400">
+              <span className="inline-block whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-r from-sky-600 via-sky-500 to-indigo-600">
                 GHODKE
               </span>
             </h1>
 
-            <p className="text-base sm:text-xl text-slate-300 font-normal leading-relaxed max-w-2xl">
+            <p className="text-base sm:text-xl text-slate-600 font-normal leading-relaxed max-w-2xl">
               Engineering cross-platform mobile frontends in{' '}
-              <span className="text-white font-medium underline decoration-sky-500/40 underline-offset-4">Flutter &amp; Riverpod</span>{' '}
+              <span className="text-slate-900 font-semibold underline decoration-sky-500/40 underline-offset-4">Flutter &amp; Riverpod</span>{' '}
               and enterprise microservices in{' '}
-              <span className="text-white font-medium underline decoration-indigo-500/40 underline-offset-4">Java 21, Spring Boot &amp; PostgreSQL</span>.
+              <span className="text-slate-900 font-semibold underline decoration-indigo-500/40 underline-offset-4">Java 21, Spring Boot &amp; PostgreSQL</span>.
               Specialized in production Play Store releases (AAB), multi-tenant schemas, and reliable RESTful APIs.
             </p>
 
@@ -81,7 +81,7 @@ export const Hero = ({ onOpenResume }) => {
               <Magnetic strength={0.25} className="w-full sm:w-auto">
                 <a
                   href="#projects"
-                  className="w-full sm:w-auto inline-flex items-center justify-center min-h-[44px] gap-3 px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-white text-[#080a0f] font-display font-bold text-xs sm:text-sm tracking-wide uppercase shadow-2xl shadow-white/10 hover:bg-slate-200 transition-all hover:scale-105"
+                  className="w-full sm:w-auto inline-flex items-center justify-center min-h-[44px] gap-3 px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-slate-900 text-white font-display font-bold text-xs sm:text-sm tracking-wide uppercase shadow-xl shadow-slate-900/15 hover:bg-slate-800 transition-all hover:scale-105"
                 >
                   <span>Explore Case Studies</span>
                   <ArrowDownRight className="w-4 h-4" />
@@ -91,9 +91,9 @@ export const Hero = ({ onOpenResume }) => {
               <Magnetic strength={0.25} className="w-full sm:w-auto">
                 <button
                   onClick={onOpenResume}
-                  className="w-full sm:w-auto inline-flex items-center justify-center min-h-[44px] gap-2.5 px-6 sm:px-7 py-3.5 sm:py-4 rounded-full bg-[#111420] hover:bg-[#161a29] text-white border border-white/[0.08] hover:border-sky-400/40 font-mono text-xs tracking-wider uppercase transition-all shadow-lg"
+                  className="w-full sm:w-auto inline-flex items-center justify-center min-h-[44px] gap-2.5 px-6 sm:px-7 py-3.5 sm:py-4 rounded-full bg-white hover:bg-slate-50 text-slate-900 border border-slate-200 hover:border-sky-400 font-mono text-xs tracking-wider uppercase transition-all shadow-sm"
                 >
-                  <FileDown className="w-4 h-4 text-sky-400" />
+                  <FileDown className="w-4 h-4 text-sky-600" />
                   <span>Inspect Official Resume</span>
                 </button>
               </Magnetic>
@@ -102,7 +102,7 @@ export const Hero = ({ onOpenResume }) => {
 
           {/* Right Column: Interactive System Architecture Widget */}
           <div className="lg:col-span-5">
-            <div className="rounded-3xl bg-gradient-to-b from-[#0e111a] to-[#080a0f] border border-white/[0.08] p-6 shadow-2xl shadow-black/60 relative overflow-hidden group hover:border-sky-500/30 transition-colors" style={{ boxShadow: 'inset 0 1px 0 0 rgba(255,255,255,0.06), 0 25px 50px -12px rgba(0,0,0,0.75)' }}>
+            <div className="rounded-3xl bg-white border border-slate-200/80 p-6 shadow-xl shadow-slate-200/60 relative overflow-hidden group hover:border-sky-400/60 transition-colors">
               {/* Header */}
               <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/[0.08]">
                 <div className="flex items-center gap-2 font-mono text-xs text-sky-400 font-bold uppercase tracking-wider">

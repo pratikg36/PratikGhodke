@@ -10,19 +10,19 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="py-14 border-t border-white/[0.06] bg-[#06080d] relative z-10 text-slate-400 font-mono text-xs">
+    <footer className="py-14 border-t border-slate-200/80 bg-[#f1f5f9] relative z-10 text-slate-600 font-mono text-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/[0.06]">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-200/80">
           {/* Brand & Title */}
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-lg bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400">
+            <div className="w-8 h-8 rounded-lg bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600">
               <Terminal className="w-4 h-4" />
             </div>
             <div className="flex flex-col sm:flex-row sm:items-center">
-              <span className="font-display font-bold text-white tracking-wide text-sm">
+              <span className="font-display font-bold text-slate-900 tracking-wide text-sm">
                 PRATIK GHODKE
               </span>
-              <span className="text-slate-400 sm:ml-2 text-xs">Software Engineer &amp; Mobile Lead</span>
+              <span className="text-slate-500 sm:ml-2 text-xs">Software Engineer &amp; Mobile Lead</span>
             </div>
           </div>
 

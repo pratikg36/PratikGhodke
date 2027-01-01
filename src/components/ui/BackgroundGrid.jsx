@@ -3,16 +3,16 @@ import React from 'react';
 export const BackgroundGrid = () => {
   return (
     <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-      {/* Dark Base */}
-      <div className="absolute inset-0 bg-[#080a0f]" />
+      {/* Light Base */}
+      <div className="absolute inset-0 bg-[#f8fafc]" />
 
       {/* Grid Pattern */}
       <div 
-        className="absolute inset-0 opacity-[0.07]"
+        className="absolute inset-0 opacity-[0.6]"
         style={{
           backgroundImage: `
-            linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-            linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px)
+            linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px)
           `,
           backgroundSize: '40px 40px',
           maskImage: 'radial-gradient(ellipse 80% 50% at 50% 0%, #000 70%, transparent 100%)',
