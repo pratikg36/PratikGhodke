@@ -19,7 +19,7 @@ export const SystemArchitectureExplorer = ({ onSelectProject }) => {
   const ActiveIcon = iconMap[activeNode.id] || Server;
 
   return (
-    <section id="architecture" className="py-24 relative z-10 bg-[#080a0f] border-t border-white/[0.06] scroll-mt-24 sm:scroll-mt-28">
+    <section id="architecture" className="py-24 relative z-10 bg-[#050609] border-t border-white/[0.08] scroll-mt-24 sm:scroll-mt-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="mb-14 pb-6 border-b border-white/[0.06] flex flex-col md:flex-row md:items-end justify-between gap-6">

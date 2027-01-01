@@ -19,7 +19,7 @@ export function App() {
 
   return (
     <SmoothScroll>
-      <div className="relative min-h-screen bg-[#080a0f] text-slate-100 selection:bg-sky-500/30 selection:text-sky-200 overflow-x-hidden font-sans">
+      <div className="relative min-h-screen bg-[#050609] text-slate-100 selection:bg-sky-500/30 selection:text-sky-200 overflow-x-hidden font-sans">
         {/* Fluid Desktop Cursor */}
         <CustomCursor />
 

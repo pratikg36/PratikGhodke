@@ -42,7 +42,7 @@ export const Navbar = ({ onOpenResume }) => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? 'py-3 bg-[#080a0f]/90 backdrop-blur-xl border-b border-white/[0.06] shadow-2xl shadow-black/40'
+          ? 'py-3 bg-[#050609]/85 backdrop-blur-xl border-b border-white/[0.08] shadow-2xl shadow-black/50'
           : 'py-6 bg-transparent'
       }`}
     >
@@ -71,7 +71,7 @@ export const Navbar = ({ onOpenResume }) => {
           </Magnetic>
 
           {/* Desktop Floating Pill Navigation */}
-          <nav className="hidden lg:flex items-center gap-1 bg-[#111420]/80 border border-white/[0.07] rounded-full p-1.5 backdrop-blur-2xl shadow-xl shadow-black/30">
+          <nav className="hidden lg:flex items-center gap-1 bg-[#0b0d14]/85 border border-white/[0.08] rounded-full p-1.5 backdrop-blur-2xl shadow-xl shadow-black/40">
             {navLinks.map((link) => {
               const isActive = activeSection === link.id;
               return (

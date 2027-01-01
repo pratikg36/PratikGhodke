@@ -76,7 +76,7 @@ export const Projects = () => {
             return (
               <div
                 key={project.id}
-                className="group relative rounded-3xl bg-gradient-to-b from-[#111420] to-[#0c0e16] border border-white/[0.07] p-4 sm:p-8 lg:p-12 hover:border-sky-500/30 transition-all duration-500 shadow-2xl overflow-hidden"
+                className="group relative rounded-3xl bg-gradient-to-b from-[#0e111a] to-[#080a0f] border border-white/[0.08] p-4 sm:p-8 lg:p-12 hover:border-sky-500/30 transition-all duration-500 shadow-2xl shadow-black/60 overflow-hidden"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
                   {/* Left Column: Context, Problem & Decisions */}

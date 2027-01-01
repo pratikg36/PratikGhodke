@@ -102,7 +102,7 @@ export const Hero = ({ onOpenResume }) => {
 
           {/* Right Column: Interactive System Architecture Widget */}
           <div className="lg:col-span-5">
-            <div className="rounded-3xl bg-gradient-to-b from-[#111420] to-[#0c0e16] border border-white/[0.07] p-6 shadow-2xl relative overflow-hidden group hover:border-sky-500/30 transition-colors">
+            <div className="rounded-3xl bg-gradient-to-b from-[#0e111a] to-[#080a0f] border border-white/[0.08] p-6 shadow-2xl shadow-black/60 relative overflow-hidden group hover:border-sky-500/30 transition-colors" style={{ boxShadow: 'inset 0 1px 0 0 rgba(255,255,255,0.06), 0 25px 50px -12px rgba(0,0,0,0.75)' }}>
               {/* Header */}
               <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/[0.08]">
                 <div className="flex items-center gap-2 font-mono text-xs text-sky-400 font-bold uppercase tracking-wider">
