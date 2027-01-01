@@ -179,6 +179,34 @@ export const Projects = () => {
                           </a>
                         </Magnetic>
                       )}
+
+                      {project.iosPortalUrl && (
+                        <Magnetic strength={0.2} className="w-full sm:w-auto">
+                          <a
+                            href={project.iosPortalUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="w-full sm:w-auto inline-flex items-center justify-center min-h-[44px] gap-2 px-4 py-3 rounded-xl bg-sky-500/10 hover:bg-sky-500/20 text-sky-300 hover:text-white border border-sky-500/30 font-mono text-xs tracking-wider uppercase transition-colors"
+                          >
+                            <span>{project.iosPortalLabel || 'Customer (iOS)'}</span>
+                            <ArrowUpRight className="w-4 h-4" />
+                          </a>
+                        </Magnetic>
+                      )}
+
+                      {project.iosBusinessAppUrl && (
+                        <Magnetic strength={0.2} className="w-full sm:w-auto">
+                          <a
+                            href={project.iosBusinessAppUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="w-full sm:w-auto inline-flex items-center justify-center min-h-[44px] gap-2 px-4 py-3 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 text-teal-300 hover:text-white border border-teal-500/30 font-mono text-xs tracking-wider uppercase transition-colors"
+                          >
+                            <span>{project.iosBusinessAppLabel || 'Business (iOS)'}</span>
+                            <ArrowUpRight className="w-4 h-4" />
+                          </a>
+                        </Magnetic>
+                      )}
                     </div>
                   </div>
 
@@ -248,7 +276,7 @@ export const Projects = () => {
                           <div className="p-3 rounded-xl bg-white/[0.02] border border-white/[0.05]">
                             <div className="flex items-center justify-between text-[11px] text-sky-400 mb-2 font-bold uppercase">
                               <span>DUAL-APP ECOSYSTEM</span>
-                              <span className="text-emerald-400">GOOGLE PLAY VERIFIED</span>
+                              <span className="text-emerald-400">PLAY STORE &amp; APP STORE</span>
                             </div>
                             <div className="flex items-center gap-1 text-[9px] sm:text-[10px] text-slate-300 overflow-x-auto py-1">
                               <span className="px-1.5 py-0.5 rounded bg-sky-500/15 text-sky-300 shrink-0 font-bold">CUSTOMER APP</span>
@@ -284,7 +312,7 @@ export const Projects = () => {
 
                           <div className="p-2.5 rounded-xl bg-white/[0.02] border border-white/[0.05] flex items-center justify-between text-[11px]">
                             <span className="text-slate-400">PRODUCTION DEPLOYMENT:</span>
-                            <span className="text-sky-300">Live Website • Play Store AABs</span>
+                            <span className="text-sky-300">Web • Play Store • App Store (iOS)</span>
                           </div>
                         </div>
                       )}
@@ -515,6 +543,28 @@ export const Projects = () => {
                   className="min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-mono tracking-wider uppercase font-bold text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 shadow-lg shadow-emerald-500/25 transition-all"
                 >
                   <span>{selectedProject.businessAppLabel || 'Business CRM'}</span>
+                  <ExternalLink className="w-4 h-4" />
+                </a>
+              )}
+              {selectedProject.iosPortalUrl && (
+                <a
+                  href={selectedProject.iosPortalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-mono tracking-wider uppercase font-bold text-white bg-gradient-to-r from-cyan-500 to-sky-600 hover:from-cyan-400 hover:to-sky-500 shadow-lg shadow-cyan-500/25 transition-all"
+                >
+                  <span>{selectedProject.iosPortalLabel || 'Customer (iOS)'}</span>
+                  <ExternalLink className="w-4 h-4" />
+                </a>
+              )}
+              {selectedProject.iosBusinessAppUrl && (
+                <a
+                  href={selectedProject.iosBusinessAppUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-mono tracking-wider uppercase font-bold text-white bg-gradient-to-r from-teal-500 to-emerald-600 hover:from-teal-400 hover:to-emerald-500 shadow-lg shadow-teal-500/25 transition-all"
+                >
+                  <span>{selectedProject.iosBusinessAppLabel || 'Business (iOS)'}</span>
                   <ExternalLink className="w-4 h-4" />
                 </a>
               )}
