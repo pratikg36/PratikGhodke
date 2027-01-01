@@ -7,7 +7,7 @@ export const portfolioData = {
     location: "Pune, Maharashtra, India",
     email: "pratikghodke03@gmail.com",
     phone: "+91 9762878326",
-    linkedin: "https://linkedin.com/in/pratikghodke",
+    linkedin: "https://www.linkedin.com/in/pratikghodke03",
     github: "https://github.com/pratikg36",
     portfolioUrl: "https://pratikg36.github.io/PratikGhodke/",
     status: "Available for Senior / Lead Engineering Roles",

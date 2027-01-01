@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { X, FileDown, ExternalLink, Printer, Loader2 } from 'lucide-react';
 
 export const ResumeModal = ({ isOpen, onClose }) => {
-  const pdfUrl = `${import.meta.env.BASE_URL}Pratik_Ghodke_Resume.pdf?t=20261027c`;
+  const pdfUrl = `${import.meta.env.BASE_URL}Pratik_Ghodke_Resume.pdf?t=20270101`;
   const [isDownloading, setIsDownloading] = useState(false);
 
   useEffect(() => {
@@ -126,7 +126,7 @@ export const ResumeModal = ({ isOpen, onClose }) => {
               <span>Pune, Maharashtra, India</span> •
               <a href="mailto:pratikghodke03@gmail.com" className="text-blue-600 hover:underline break-all sm:break-normal">pratikghodke03@gmail.com</a> •
               <span className="whitespace-nowrap">+91 9762878326</span> •
-              <a href="https://linkedin.com/in/pratikghodke" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline break-all sm:break-normal">linkedin.com/in/pratikghodke</a> •
+              <a href="https://www.linkedin.com/in/pratikghodke03" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline break-all sm:break-normal">linkedin.com/in/pratikghodke03</a> •
               <a href="https://github.com/pratikg36" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline break-all sm:break-normal">github.com/pratikg36</a> •
               <a href="https://pratikg36.github.io/PratikGhodke/" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline font-semibold break-all sm:break-normal">Portfolio: pratikg36.github.io/PratikGhodke</a>
             </div>
